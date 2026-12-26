@@ -2,7 +2,7 @@
 
 *The Eternal Universe.*
 
-Runs on Aleא (Aleph): a rolling release: molecules, cells and tissues always changing, so no fixed version.
+Runs on Aleא (Aleph), a rolling release: molecules, cells and tissues always changing, so no fixed version.
 
 Building infrastructure for trust, love, and understanding. No gatekeepers.
 
